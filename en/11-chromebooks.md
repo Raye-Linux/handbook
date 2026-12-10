@@ -34,7 +34,7 @@ bought: the same board name is sold under several model names.
 3. Note the two columns that matter for the next steps: **RW_LEGACY** and
    **UEFI Firmware (Full ROM)**, and the **WP Method**.
 
-Raye also needs **25 GB** of free space and 4 GB of memory (8 GB
+Raye also needs **25 GB** of free space and 3 GB of memory (8 GB
 recommended). A Chromebook with 32 GB of storage is just enough, one with
 16 GB is not.
 

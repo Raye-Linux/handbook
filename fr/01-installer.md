@@ -2,8 +2,11 @@
 
 ## Ce qu'il vous faut
 
-- Un PC 64 bits (Intel ou AMD) qui démarre en mode UEFI, 4 Go de mémoire
-  (8 Go conseillés) et 25 Go d'espace libre.
+- Un PC 64 bits (Intel ou AMD, double cœur de 2008 ou plus récent, comme un
+  Core 2 Duo) qui démarre en mode UEFI ou dans l'ancien mode BIOS, 3 Go de
+  mémoire (8 Go conseillés) et 25 Go d'espace libre (un disque dur suffit, un
+  SSD est conseillé). Essayé par notre communauté sur un portable de 2009
+  (Core 2 Duo, 3 Go de mémoire, disque dur).
 - Une clé USB de 8 Go ou plus. Tout ce qu'elle contient sera effacé.
 - Une vingtaine de minutes, et une sauvegarde de vos fichiers importants :
   l'installation peut effacer le disque choisi.

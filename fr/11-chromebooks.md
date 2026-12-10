@@ -37,7 +37,7 @@ acheté : un même nom de carte est vendu sous plusieurs noms de modèle.
 3. Notez les deux colonnes utiles pour la suite : **RW_LEGACY** et **UEFI
    Firmware (Full ROM)**, ainsi que **WP Method**.
 
-Raye a aussi besoin de **25 Go** d'espace libre et de 4 Go de mémoire
+Raye a aussi besoin de **25 Go** d'espace libre et de 3 Go de mémoire
 (8 Go conseillés). Un Chromebook de 32 Go de stockage suffit tout juste,
 un de 16 Go non.
 
