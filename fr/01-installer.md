@@ -29,9 +29,14 @@ démarrable.
 - **Sous Linux Mint :** clic droit sur l'image, « Créer une clé USB
   démarrable ». Fedora Media Writer et GNOME Disques (« Restaurer l'image
   disque ») fonctionnent aussi.
-- Ventoy n'est pas encore testé. Il peut fonctionner (avec le Secure Boot,
-  il demande une fois d'enregistrer sa clé), mais Rufus en mode DD reste le
-  plus sûr.
+- **Ventoy** (testé avec la 1.1.19, UEFI et BIOS) : copiez l'image sur la
+  clé, attendez la fin de la copie et éjectez la clé avant de la débrancher.
+  Avec le Secure Boot, Ventoy demande une fois d'enregistrer sa clé. Prenez
+  « Boot in normal mode ». S'il s'arrête sur « invalid magic number » ou
+  « you need to load the kernel first », la copie sur la clé est incomplète :
+  choisissez **File checksum** dans le menu de Ventoy, comparez le SHA-256
+  avec la page de téléchargement, et copiez l'image à nouveau (ou utilisez
+  Rufus en mode DD).
 
 Si l'outil dit que l'écriture a échoué, essayez un autre port USB, lancez
 l'outil avec tous les droits, ou prenez une autre clé : les clés sans marque

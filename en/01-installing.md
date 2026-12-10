@@ -27,8 +27,13 @@ bootable.
   and start it with full rights.
 - **On Linux Mint:** right-click the image and choose "Make bootable USB
   stick". Fedora Media Writer and GNOME Disks ("Restore Disk Image") work too.
-- Ventoy is not tested yet. It may work (with Secure Boot it asks once to
-  enroll its key), but Rufus in DD mode is the surest.
+- **Ventoy** (tested with 1.1.19, UEFI and BIOS): copy the image onto the
+  stick, wait until the copy has finished, and eject the stick before
+  unplugging it. With Secure Boot, Ventoy asks once to enroll its key. Pick
+  "Boot in normal mode". If it stops on "invalid magic number" or "you need
+  to load the kernel first", the copy on the stick is incomplete: choose
+  **File checksum** in Ventoy's menu, compare the SHA-256 with the download
+  page, and copy the image again (or use Rufus in DD mode).
 
 If the tool says the write failed, try another USB port, start the tool
 with full rights, or use another stick: cheap no-name sticks often fail on
