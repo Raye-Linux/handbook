@@ -19,6 +19,7 @@ tree every one of them must be there: a renamed or deleted source is a
 failure, not a quiet pass. A handbook cloned on its own (no sibling repo at
 all) runs the checks that need nothing else and says so on the line.
 """
+import json
 import pathlib
 import re
 import sys
@@ -503,6 +504,22 @@ def test_the_beta_page_does_not_deny_what_the_layer_carries():
                         f"{lang}/{name} says {what} is missing, and the "
                         f"Windows layer carries {component}: "
                         f"{' '.join(block.split())[:90]!r}")
+
+def test_the_tiktok_page_sends_people_to_obs_for_raye():
+    """"Go live on TikTok" rests on OBS Studio for Raye: the Store must still
+    offer it in place of the Windows one, and both languages say so."""
+    pages = [ROOT / "en" / "13-go-live-on-tiktok.md", ROOT / "fr" / "13-direct-tiktok.md"]
+    for page in pages:
+        text = page.read_text(encoding="utf-8")
+        assert "OBS Studio" in text and "LIVE Producer" in text, page.name
+        assert f"/{page.name})" in README.read_text(encoding="utf-8"), f"README does not list {page.name}"
+    data = RAYE / "store" / "data" / "windows-programs.json"
+    if not data.is_file():
+        return
+    entries = json.loads(data.read_text(encoding="utf-8"))
+    entries = entries if isinstance(entries, list) else entries.get("programs", [])
+    obs = [e for e in entries if e.get("profile") == "obs"]
+    assert obs and obs[0].get("native") == "com.obsproject.Studio", "the Store no longer offers OBS Studio for Raye"
 
 
 if __name__ == "__main__":
