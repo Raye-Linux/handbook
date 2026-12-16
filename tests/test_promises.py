@@ -187,7 +187,9 @@ def test_rights_are_root_and_sudo():
     bad = [f"{p.relative_to(ROOT)}:{n}"
            for p in LINKED
            for n, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1)
-           if ADMINISTRATOR.search(line)]
+           # the pages 20 to 28 are about the Raye Team, whose "Admin" is a team role, not an account kind
+           if ADMINISTRATOR.search(line) and not re.match(r"2[0-8]-", p.name)
+           and not (p.name == "README.md" and re.search(r"/2[0-8]-", line))]
     assert not bad, "the handbook says administrator: " + ", ".join(bad)
     po = source("settings/po/fr/raye-settings.po")
     if po is None:
@@ -520,6 +522,39 @@ def test_the_tiktok_page_sends_people_to_obs_for_raye():
     entries = entries if isinstance(entries, list) else entries.get("programs", [])
     obs = [e for e in entries if e.get("profile") == "obs"]
     assert obs and obs[0].get("native") == "com.obsproject.Studio", "the Store no longer offers OBS Studio for Raye"
+
+
+TEAM_PAGES = (("20-team-rules.md", "20-regles-equipe.md"), ("21-moderator-guide.md", "21-guide-moderateur.md"),
+              ("22-developer-guide.md", "22-guide-developpeur.md"), ("23-translator-guide.md", "23-guide-traducteur.md"),
+              ("24-tester-guide.md", "24-guide-testeur.md"), ("25-designer-guide.md", "25-guide-designer.md"),
+              ("26-support-guide.md", "26-guide-support.md"), ("27-senior-admin-guide.md", "27-guide-senior-admin.md"),
+              ("28-team-roles.md", "28-roles-equipe.md"))
+
+
+def test_team_guides_exist_in_both_languages_and_are_listed():
+    """The onboarding kits of the website link to these pages by name."""
+    readme = README.read_text(encoding="utf-8")
+    for en, fr in TEAM_PAGES:
+        for lang, name in (("en", en), ("fr", fr)):
+            page = ROOT / lang / name
+            assert page.is_file(), f"missing {lang}/{name}"
+            assert f"{lang}/{name})" in readme, f"README does not list {lang}/{name}"
+        # same tables and same commands in both languages
+        a, b = (ROOT / "en" / en).read_text(encoding="utf-8"), (ROOT / "fr" / fr).read_text(encoding="utf-8")
+        assert a.count("|---") == b.count("|---"), f"{en}: the tables differ between languages"
+        for cmd in sorted(set(re.findall(r"`(/[a-z-]+)", a))):
+            assert cmd in b, f"{fr} lost the command {cmd}"
+
+
+def test_moderator_guide_names_only_commands_the_bot_has():
+    """Every slash command of the moderator guide is a file of RivenBot's Moderation folder."""
+    folder = RAYE.parent / "RivenBot" / "commands" / "Moderation"
+    if not folder.is_dir():
+        print("  (no RivenBot next to the handbook: command names not checked)")
+        return
+    text = (ROOT / "en" / "21-moderator-guide.md").read_text(encoding="utf-8")
+    for cmd in sorted(set(re.findall(r"`/([a-z-]+)", text))):
+        assert (folder / f"{cmd}.js").is_file(), f"/{cmd} is not a RivenBot moderation command"
 
 
 if __name__ == "__main__":

@@ -24,6 +24,15 @@ Ce manuel est celui de **Raye Linux 1.0**.
 | Chromebooks | [Installer sur un Chromebook](fr/11-chromebooks.md) | [Installing on a Chromebook](en/11-chromebooks.md) |
 | Hyprland | [Hyprland sur Raye : tout changer](fr/12-hyprland.md) | [Hyprland on Raye: change everything](en/12-hyprland.md) |
 | Going live on TikTok | [Passer en direct sur TikTok](fr/13-direct-tiktok.md) | [Go live on TikTok from Raye](en/13-go-live-on-tiktok.md) |
+| Community rules | [Règles de la communauté](fr/20-regles-equipe.md) | [Community rules](en/20-team-rules.md) |
+| Moderator guide | [Guide du modérateur](fr/21-guide-moderateur.md) | [Moderator guide](en/21-moderator-guide.md) |
+| Developer guide | [Guide du développeur](fr/22-guide-developpeur.md) | [Developer guide](en/22-developer-guide.md) |
+| Translator guide | [Guide du traducteur](fr/23-guide-traducteur.md) | [Translator guide](en/23-translator-guide.md) |
+| Tester guide | [Guide du testeur](fr/24-guide-testeur.md) | [Tester guide](en/24-tester-guide.md) |
+| Design, video, writing, events | [Design, vidéo, rédaction, événements](fr/25-guide-designer.md) | [Design, video, writing, events](en/25-designer-guide.md) |
+| Support guide | [Guide du support](fr/26-guide-support.md) | [Support guide](en/26-support-guide.md) |
+| Senior and admin guide | [Guide senior et admin](fr/27-guide-senior-admin.md) | [Senior and admin guide](en/27-senior-admin-guide.md) |
+| Roles and levels | [Rôles et niveaux](fr/28-roles-equipe.md) | [Roles and levels](en/28-team-roles.md) |
 
 Testing the beta: read **Reporting a problem** before you need it, and
 **What this beta still gets wrong** when something breaks - your problem
