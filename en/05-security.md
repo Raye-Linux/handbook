@@ -34,6 +34,27 @@ the restart a blue screen shows. Press a key **within 10 seconds**, choose
 **Enroll MOK**, **Continue**, **Yes**, type the six-digit code Settings
 showed, then **Reboot**. The original kernel stays installed as a fallback.
 
+### "bad shim lock signature" at startup
+
+With Secure Boot on, a startup that stops on `error: bad shim lock
+signature` / `you need to load the kernel first` means the firmware does
+not know the Raye key: the Raye kernel is signed, but its key has to be
+enrolled once (a MOK). It happens when Secure Boot was off while the
+Raye kernel was set up and is turned on afterwards, or when the firmware's
+keys were reset.
+
+1. Restart, open the firmware setup and turn Secure Boot **off**.
+2. Start Raye, open **Settings → Drivers → Raye kernel** and enroll the
+   key as described above (or, in a terminal:
+   `sudo mokutil --import /usr/share/raye/kernel/raye-boot.der`, choose a
+   one-time password, restart, then **Enroll MOK** and type that password).
+3. Restart once more, turn Secure Boot back **on**.
+
+From now on Raye keeps Ubuntu's signed kernel as a fallback until the key
+is really enrolled. The key (public part) is also at
+https://dl.rayelinux.com/keys/ ; the kernel and its modules are always
+signed, so nothing needs to be left unsigned.
+
 ## Starting Windows
 
 If Windows is installed alongside, **Restart to Windows** in the menu
