@@ -38,6 +38,30 @@ une fois : au redémarrage, un écran bleu apparaît. Appuyez sur une touche
 tapez le code à 6 chiffres affiché par Paramètres, puis **Reboot**. Le noyau
 d'origine reste installé en secours.
 
+### « bad shim lock signature » au démarrage
+
+Avec Secure Boot activé, un démarrage qui s'arrête sur
+`error: bad shim lock signature` / `you need to load the kernel first`
+veut dire que le firmware ne connaît pas la clé Raye : le noyau Raye est
+signé, mais sa clé doit être enrôlée une fois (un MOK). Cela arrive
+quand Secure Boot était désactivé pendant la mise en place du noyau Raye
+puis est activé ensuite, ou quand les clés du firmware ont été
+réinitialisées.
+
+1. Redémarrez, ouvrez la configuration du firmware et **désactivez**
+   Secure Boot.
+2. Démarrez Raye, ouvrez **Paramètres → Pilotes → Noyau Raye** et
+   enrôlez la clé comme décrit plus haut (ou, dans un terminal :
+   `sudo mokutil --import /usr/share/raye/kernel/raye-boot.der`, choisissez
+   un mot de passe à usage unique, redémarrez, puis **Enroll MOK** et
+   saisissez ce mot de passe).
+3. Redémarrez encore une fois, puis **réactivez** Secure Boot.
+
+Désormais Raye garde le noyau signé d'Ubuntu en secours tant que la clé
+n'est pas réellement enrôlée. La clé (partie publique) est aussi sur
+https://dl.rayelinux.com/keys/ ; le noyau et ses modules sont toujours
+signés, rien n'a besoin d'être laissé non signé.
+
 ## Démarrer sur Windows
 
 Si Windows est installé à côté, **Redémarrer sur Windows** dans le menu
