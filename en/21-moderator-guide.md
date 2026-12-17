@@ -57,9 +57,8 @@ You never moderate an argument you are part of: call another moderator.
 
 Only sanctions given by a **person** count, never the bot's own automatic
 filters. When the person sanctioned is a **team member**, the site takes
-points once per sanction: warning 2, timeout 4, kick 8, ban 15, at most 10
-points in a day (a big one is taken over several days). A temporary ban is
-written in the log but costs no points for now. Moderators are therefore
+points once per sanction: warning 2, timeout 4, kick 8, temporary ban 8 (like a kick), ban 15, at most 10
+points in a day (a big one is taken over several days). Moderators are therefore
 careful with team members: a sanction is a decision, not a reaction.
 
 ## Good habits
