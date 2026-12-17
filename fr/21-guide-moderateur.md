@@ -66,9 +66,9 @@ appelez un autre modérateur.
 Seules les sanctions données par une **personne** comptent, jamais les filtres
 automatiques du bot. Quand la personne sanctionnée est un **membre de
 l'équipe**, le site retire des points une fois par sanction : avertissement 2,
-timeout 4, expulsion 8, bannissement 15, et 10 points au maximum par jour (une
-grosse sanction est répartie sur plusieurs jours). Un bannissement temporaire
-est écrit dans le journal mais ne coûte pas de points pour l'instant. Les
+timeout 4, expulsion 8, bannissement temporaire 8 (comme une expulsion),
+bannissement 15, et 10 points au maximum par jour (une grosse sanction est
+répartie sur plusieurs jours). Les
 modérateurs sont donc prudents avec les membres de l'équipe : une sanction est
 une décision, pas une réaction.
 
