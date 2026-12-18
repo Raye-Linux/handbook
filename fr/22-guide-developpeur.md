@@ -22,9 +22,10 @@ Codeberg, GitLab et le Forgejo de Raye.
 
 ## Comment vous travaillez
 
-1. **Une tâche à la fois.** Prenez une tâche dans la liste des tâches (le bot
-   vous envoie une proposition avec un lien). Terminez-la, ou rendez-la, avant
-   de prendre la suivante.
+1. **Une tâche à la fois.** Une tâche proposée est facultative : le bot vous
+   envoie une proposition avec un lien, et refuser ne coûte rien. Une fois
+   acceptée, terminez-la avant son échéance (2 points en moins, une fois, si
+   vous la ratez) avant de prendre la suivante.
 2. **Branche `dev`.** Chaque modification va dans `dev`, jamais dans `main`. Le
    propriétaire fait passer `dev` dans `main` quand c'est prêt.
 3. **Les tests d'abord.** Écrivez le test qui échoue sans votre modification,

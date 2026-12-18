@@ -21,9 +21,10 @@ on Codeberg, GitLab and the Raye Forgejo.
 
 ## How you work
 
-1. **One task at a time.** Take a task from the Tasks list (the bot sends you
-   an offer with a link). Finish it, or give it back, before you take the
-   next one.
+1. **One task at a time.** A proposed task is optional: the bot sends you an
+   offer with a link, and declining costs nothing. Once you accept it, finish
+   it by its deadline (2 points lost, once, if you miss it) before you take
+   the next one.
 2. **Branch `dev`.** Every change goes to `dev`, never to `main`. The owner
    moves `dev` to `main` when it is ready.
 3. **Tests first.** Write the test that fails without your change, then the

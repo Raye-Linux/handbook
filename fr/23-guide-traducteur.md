@@ -11,8 +11,11 @@ applications, le site et ce manuel.
 
 ## Comment vous travaillez
 
-1. Prenez **une tâche à la fois** dans la liste des tâches (une langue, une
-   application, une page).
+1. Votre tâche de traduction vous est **confiée** pour votre ou vos langues :
+   elle est obligatoire et a une échéance (voir Tâches dans « Rôles et niveaux »).
+   Les autres tâches de la liste sont facultatives : prenez-en **une à la fois**
+   (une langue, une application, une page). Besoin de plus de temps ? Dites-le
+   sur la page de la tâche.
 2. Travaillez dans les fichiers de traduction du dépôt, sur la branche `dev`,
    et envoyez une pull request vers `dev`.
 3. Gardez les **mêmes termes** que le reste de Raye : regardez ce que disent

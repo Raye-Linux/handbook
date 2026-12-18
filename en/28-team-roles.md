@@ -58,9 +58,39 @@ A red flag from staff freezes the score until someone looks at it.
 
 ## Tasks
 
-The team offers tasks by skill. You accept one from the link in the message,
-**one at a time**. When you finish, you send a proof (a link or a screenshot,
-and a short text) and the points are added once it is approved.
+There are two kinds of task, and the message always says which one.
+
+**Proposed tasks** are found by Raye's local AI in the Discord backlog. They
+are **optional**: declining or ignoring one costs nothing. You accept from the
+link in the message, **one proposed task at a time**. Once you accepted it,
+finish it by its deadline (7 days when none is written). If you miss it you
+lose **2 points, once**, and the task goes to someone else. The day before the
+deadline your daily reminder says so. In the same message you can press
+**Accept all tasks like this** to take every later task of the same skill
+automatically (only while you hold no other proposed task). You stop it at any
+time from the link in the message that tells you a task was taken for you, or
+you ask the staff.
+
+**Assigned tasks** are written by the owner, the staff or Claude (the
+coordinator) and **given** to named members, for example each translator gets
+the translation task of their own language. They are **mandatory**: there is no
+decline button. The task shows its deadline (a task with no deadline, such as
+the older strings "by Raye 5.0", is never late). If it is not done by the
+deadline you lose **half of its points (2 at least), once**, and the task stays
+yours. You are reminded 2 days and 1 day before. If you need more time press
+**I need more time** on the task page: the staff are told and can extend the
+deadline or excuse you.
+
+If you declared an absence you are not penalised while you are away (and for a
+day after you are back). A missed task also counts as low activity for the
+inactivity rules, but never costs a second penalty for the same task.
+
+**One reminder a day**: if you hold several tasks, a single Discord message
+lists all of them, each with its title, its deadline and a link to the message
+where it was given or offered.
+
+When you finish, you send a proof (a link or a screenshot, and a short text)
+and the points are added once it is approved.
 
 ## Who to ask
 
