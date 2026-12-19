@@ -30,8 +30,7 @@ another PC is useful and earns points.
 - Do not test on a PC with data you cannot lose without a backup.
 - Do not share private data in a report: remove names, addresses and
   tokens from screenshots.
-- Do not report a problem that is already listed in **What this beta still
-  gets wrong**.
+- Do not report a problem that is already listed in **Known issues**.
 
 ## Helping newcomers
 

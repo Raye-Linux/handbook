@@ -13,7 +13,7 @@
 
 ## 1. Download the image
 
-Download the Raye image (the `.iso` file, about 2.9 GB) from
+Download the Raye image (the `.iso` file, about 3.23 GB) from
 rayelinux.com. To be sure the download is complete, its size must match the
 one on the download page, and its SHA-256 must match the one shown there.
 
@@ -71,6 +71,8 @@ not available yet: it is coming in a future update.
    Read the summary at the bottom: it shows what each system will get.
 4. **Account**: your name, a login and a password. You can also sign in to a
    Raye account (optional) to sync your settings.
+   Then choose a PIN or password for sign-in. Set up security questions so
+   you can recover access from the sign-in screen.
 5. **Privacy**: your choices, all off by default.
 6. **Install**: it takes about ten minutes.
 

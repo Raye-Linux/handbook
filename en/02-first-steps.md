@@ -6,6 +6,26 @@ The bottom bar works like the one you know: the button with the Raye eye
 opens the Start menu, open apps sit in the middle, the clock, network and
 sound on the right.
 
+In Settings → Personalization, choose Windows 10 for a left-aligned taskbar,
+Start tiles and Action Center. Choose Windows 11 to center the icons again.
+
+In Start, right-click an app and choose Add to desktop, or drag it onto the
+desktop. You can also have Raye create shortcuts for newly installed apps.
+
+Raye Community comes installed and pinned to the taskbar. Open it and sign in
+with your Raye account to chat with other users.
+
+## Display and games
+
+In Settings → System → Display, select your monitor and choose Custom
+resolution. Enter the width, height and refresh rate. This also works on
+Hyprland.
+
+To fill the screen while playing at a lower resolution, open Settings → Gaming
+→ Stretched resolution. Choose the game resolution and smooth, sharp or FSR
+scaling. In Steam, open the game’s properties and paste the command shown into
+Launch Options.
+
 ## Shortcuts
 
 | Keys | What it does |

@@ -13,7 +13,7 @@
 
 ## 1. Télécharger l'image
 
-Téléchargez l'image de Raye (le fichier `.iso`, environ 2,9 Go) sur
+Téléchargez l'image de Raye (le fichier `.iso`, environ 3,23 Go) sur
 rayelinux.com. Pour être sûr que le téléchargement est complet, sa taille
 doit correspondre à celle de la page de téléchargement, et son SHA-256 à
 celui qui y est indiqué.
@@ -75,6 +75,9 @@ pas encore possible : ça arrive dans une prochaine mise à jour.
 4. **Compte** : votre nom, un identifiant et un mot de passe. Vous pouvez
    aussi vous connecter à un compte Raye (facultatif) pour synchroniser vos
    réglages.
+   Choisissez ensuite le code PIN ou le mot de passe pour ouvrir la session.
+   Configurez les questions de sécurité pour récupérer l’accès depuis
+   l’écran de connexion.
 5. **Confidentialité** : vos choix, tous désactivés par défaut.
 6. **Installation** : une dizaine de minutes.
 

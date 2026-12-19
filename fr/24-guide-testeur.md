@@ -35,8 +35,7 @@ Confirmer un bug sur un autre PC est utile et rapporte des points.
   sans sauvegarde.
 - Ne partagez pas de données privées dans un rapport : retirez les noms, les
   adresses et les jetons des captures d'écran.
-- Ne signalez pas un problème déjà listé dans **Ce que cette bêta fait encore
-  mal**.
+- Ne signalez pas un problème déjà listé dans **Problèmes connus**.
 
 ## Aider les nouveaux venus
 

@@ -1,9 +1,8 @@
 # Signaler un problème
 
-C'est une version bêta : la chose la plus utile que vous puissiez en
-faire, c'est dire ce qui a mal tourné. Deux portes, lues toutes les deux :
+Décrivez le problème et indiquez comment le reproduire. Choisissez le moyen qui vous convient.
 
-- un ticket sur **https://github.com/Raye-Linux/releases/issues**
+- un ticket sur **https://github.com/Raye-Linux/iso/issues**
 - un courriel à **bonjour@rayelinux.com**
 
 ## Quoi écrire
