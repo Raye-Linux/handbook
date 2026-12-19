@@ -19,6 +19,7 @@ Tous les dépôts sont dans l'organisation Raye-Linux sur GitHub
 (https://github.com/Raye-Linux) : iso, kernel, settings, theme, store, files,
 update, website, handbook et les autres. Les mêmes dépôts sont copiés sur
 Codeberg, GitLab et le Forgejo de Raye.
+Le dépôt `security` contient les paquets, la configuration et la documentation de Raye Linux Security.
 
 ## Comment vous travaillez
 
