@@ -10,8 +10,10 @@ website and this handbook.
 
 ## How you work
 
-1. Take **one task at a time** from the Tasks list (a language, an app, a
-   page).
+1. Your translation task is **given to you** for your own language(s): it is
+   mandatory and has a deadline (see Tasks in "Roles and levels"). Other
+   tasks from the Tasks list are optional: take **one at a time** (a
+   language, an app, a page). Need more time? Say so on the task page.
 2. Work in the translation files of the repository, on the `dev` branch, and
    send a pull request against `dev`.
 3. Keep the **same terms** as the rest of Raye: look at what the other pages
