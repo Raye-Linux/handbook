@@ -62,6 +62,18 @@ n'est pas réellement enrôlée. La clé (partie publique) est aussi sur
 https://dl.rayelinux.com/keys/ ; le noyau et ses modules sont toujours
 signés, rien n'a besoin d'être laissé non signé.
 
+## Les cartes Wi-Fi Broadcom
+
+Certains portables plus anciens ont une carte Wi-Fi Broadcom qui ne marche
+qu'avec le pilote fermé de Broadcom. Si l'ordinateur a une de ces cartes, Raye
+installe ce pilote tout seul. Les cartes que les pilotes libres font bien
+marcher ne changent pas.
+
+Ce pilote a une limite : certaines protections du processeur dans le noyau ne
+couvrent pas le code de Broadcom. Le reste du système les garde. Pour éviter
+ce pilote, utilisez un adaptateur Wi-Fi USB ou un câble réseau, et retirez-le
+avec `sudo apt remove linux-modules-broadcom-wl-raye`.
+
 ## Démarrer sur Windows
 
 Si Windows est installé à côté, **Redémarrer sur Windows** dans le menu

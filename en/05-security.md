@@ -55,6 +55,17 @@ is really enrolled. The key (public part) is also at
 https://dl.rayelinux.com/keys/ ; the kernel and its modules are always
 signed, so nothing needs to be left unsigned.
 
+## Broadcom Wi-Fi cards
+
+Some older laptops have a Broadcom Wi-Fi card that only works with Broadcom's
+own closed driver. When a computer has such a card, Raye installs that driver
+by itself. Cards that the free drivers run well are left alone.
+
+This driver has a limit: some of the processor protections of the kernel do
+not cover Broadcom's code. The rest of the system keeps them. To avoid the
+driver, use a USB Wi-Fi adapter or a network cable, and remove it with
+`sudo apt remove linux-modules-broadcom-wl-raye`.
+
 ## Starting Windows
 
 If Windows is installed alongside, **Restart to Windows** in the menu
