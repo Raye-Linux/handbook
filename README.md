@@ -42,6 +42,15 @@ may already be written down there.
 
     python3 -m pytest tests
 
+## Packages and help
+
+This repository makes no package: the guide is read here and on rayelinux.com.
+
+- Where everything is: [the map of Raye's repositories](https://github.com/Raye-Linux)
+- Send a change: [CONTRIBUTING.md](CONTRIBUTING.md)
+- Ask a question: `#development` on [Discord](https://discord.gg/rayelinux)
+- Report a bug: [an issue here](https://github.com/Raye-Linux/handbook/issues)
+
 ## License
 
 CC BY-SA 4.0, see `LICENSE`.
