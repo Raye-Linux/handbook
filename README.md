@@ -4,10 +4,17 @@ How to install, use and fix Raye Linux, written for people coming from
 Windows. Short pages, plain words, no terminal unless there is really no
 other way.
 
-This handbook is the one for **Raye Linux 3.0** - the release in `VERSION`,
-which mirrors `iso/VERSION`. Nothing else here repeats the number.
+This handbook follows the current **Stable** release of Raye Linux. Update
+Raye before you compare a page with your screen.
 
-Ce manuel est celui de **Raye Linux 3.0**.
+Ce manuel suit la version **Stable** actuelle de Raye Linux. Mettez Raye à jour
+avant de comparer une page avec votre écran.
+
+Это руководство описывает текущую версию Raye Linux из канала **Stable**:
+[начать с установки](ru/01-installing.md).
+
+Цей посібник описує поточну версію Raye Linux з каналу **Stable**:
+[почати зі встановлення](uk/01-installing.md).
 
 | | Français | English |
 |---|---|---|
@@ -34,9 +41,14 @@ Ce manuel est celui de **Raye Linux 3.0**.
 | Senior and admin guide | [Guide senior et admin](fr/27-guide-senior-admin.md) | [Senior and admin guide](en/27-senior-admin-guide.md) |
 | Roles and levels | [Rôles et niveaux](fr/28-roles-equipe.md) | [Roles and levels](en/28-team-roles.md) |
 
-Testing the beta: read **Reporting a problem** before you need it, and
-**Known issues** when something breaks - your problem
-may already be written down there.
+Pages 01 to 13 also exist in Russian (`ru/`) and Ukrainian (`uk/`).
+
+Testing a new version: read **Reporting a problem** before you need it, and
+**Known issues** when something breaks. Your problem may already be written
+down there.
+
+`VERSION` is only for the release tools and the tests, which find the release
+notes with it. No page repeats the number.
 
 ## Test
 

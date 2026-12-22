@@ -19,6 +19,21 @@ Everything shows in **Settings → Raye Update**: what is waiting, the last
 check, and **Install now** when nothing needs a restart, so you do not
 have to wait for the next good moment.
 
+<a id="channels"></a>
+## Choosing a channel
+
+**Settings → Raye Update → Raye Insider** decides how early you get new things:
+
+- **Stable**: tested updates for every day. This is the recommended channel.
+- **Public Beta**: new features a few weeks early. Open to everyone.
+- **Beta**: features while they are being finished. Expect small problems.
+- **Dev**: every change as soon as it is made. Things can break.
+
+Beta and Dev need a Raye account that was accepted: sign in under
+**Settings → Accounts**, then apply on rayelinux.com. You can go back to
+Stable whenever you like. Nothing is taken away: the newer versions you have
+stay until Stable catches up.
+
 ## Pausing updates
 
 In **Settings → Raye Update**, pick **1 to 5 weeks**, then **Pause**. While

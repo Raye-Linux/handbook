@@ -26,8 +26,8 @@ dépôts, gardez le même ton et les mêmes termes que le reste de Raye, et
 vérifiez votre texte dans l'interface réelle avant de l'envoyer. Un compte
 GitHub est nécessaire.
 
-**Testeur.** Les testeurs essaient Raye Linux avant tout le monde, sur la bêta
-privée, la bêta publique ou le canal Dev, et signalent ce qui casse avec une
+**Testeur.** Les testeurs essaient Raye Linux avant tout le monde, sur le canal
+Bêta publique, Bêta ou Dev, et signalent ce qui casse avec une
 description claire, les étapes et les journaux.
 
 **Autre.** Autre désigne les compétences dont l'équipe a besoin et qui ne sont

@@ -21,6 +21,25 @@ Tout se voit dans **Paramètres → Raye Update** : ce qui attend, la dernière
 vérification, et le bouton **Installer maintenant** quand rien ne demande
 de redémarrage, pour ne pas attendre le prochain bon moment.
 
+<a id="channels"></a>
+## Choisir un canal
+
+**Paramètres → Raye Update → Raye Insider** décide à quel moment vous recevez
+les nouveautés :
+
+- **Stable** : des mises à jour testées, pour tous les jours. C'est le canal
+  recommandé.
+- **Bêta publique** : les nouveautés quelques semaines en avance. Ouvert à
+  tous.
+- **Bêta** : les nouveautés pendant qu'on les termine. Attendez-vous à de
+  petits problèmes.
+- **Dev** : chaque changement dès qu'il est fait. Des choses peuvent casser.
+
+Bêta et Dev demandent un compte Raye accepté : connectez-vous dans
+**Paramètres → Comptes**, puis postulez sur rayelinux.com. Vous pouvez revenir
+à Stable quand vous voulez. Rien n'est retiré : les versions plus récentes
+restent en place jusqu'à ce que Stable les rattrape.
+
 ## Mettre les mises à jour en pause
 
 Dans **Paramètres → Raye Update**, choisissez de **1 à 5 semaines**, puis

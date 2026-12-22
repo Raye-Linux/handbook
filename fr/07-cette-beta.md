@@ -30,9 +30,9 @@ fois de suite, Raye passe tout seul à un mode d'affichage plus simple, ce qui
 aide certaines cartes mais pas toutes. Si cela vous arrive, dites-le dans
 #bugs sur Discord : l'équipe y travaille encore.
 
-**Pas de noyau Raye avec le pilote NVIDIA.** Les modules précompilés de
-NVIDIA ne se chargent qu'avec le noyau standard : Paramètres ne propose donc
-pas le noyau Raye sur un PC qui les utilise, et dit pourquoi.
+**Le noyau Raye ne prend pas en charge tous les pilotes NVIDIA.** Il a des
+modules pour les pilotes actuels. Si le vôtre n'en a pas, Paramètres ne
+propose pas le noyau Raye et dit pourquoi.
 
 **L'appli Carte graphique est nouvelle.** Sa courbe de ventilateur et sa
 limite de puissance ont été vérifiées sur des données de test, pas encore

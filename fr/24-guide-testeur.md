@@ -6,10 +6,13 @@ qu'un correctif.
 
 ## Ce que vous testez
 
-- Les canaux **bêta privée** et **bêta publique** : ce qui est sur le point
-  d'être livré.
-- Le canal **Dev** (réservé aux testeurs des développeurs) : ce qui vient
-  d'être écrit.
+- Le canal **Bêta publique**, ouvert à tous : ce qui est sur le point d'être
+  livré.
+- Le canal **Bêta** : les nouveautés pendant qu'on les termine.
+- Le canal **Dev** : chaque changement dès qu'il est fait.
+
+Bêta et Dev demandent un compte Raye accepté. **Les mises à jour**, dans ce
+manuel, explique comment changer de canal et revenir à Stable.
 
 Lisez **Signaler un problème** dans ce manuel avant d'en avoir besoin.
 

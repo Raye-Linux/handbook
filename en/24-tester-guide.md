@@ -6,8 +6,12 @@ fix.
 
 ## What you test
 
-- **Private beta** and **Public beta** channels: what is about to ship.
-- **Dev** channel (developers' testers only): what was just written.
+- **Public Beta** channel, open to everyone: what is about to ship.
+- **Beta** channel: features while they are being finished.
+- **Dev** channel: every change as soon as it is made.
+
+Beta and Dev need a Raye account that was accepted. **Updates** in this
+handbook explains how to change channel and how to go back to Stable.
 
 Read **Reporting a problem** in this handbook before you need it.
 

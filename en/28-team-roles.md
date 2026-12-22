@@ -23,8 +23,8 @@ language. You work on translation files in the repositories, keep the same
 tone and the same terms as the rest of Raye, and check your text in the real
 interface before you send it. A GitHub account is needed.
 
-**Tester.** Testers try Raye Linux before everyone else, on the private beta,
-the public beta or the Dev channel, and report what breaks with a clear
+**Tester.** Testers try Raye Linux before everyone else, on the Public
+Beta, Beta or Dev channel, and report what breaks with a clear
 description, the steps and the logs.
 
 **Other.** Other is for the skills the team needs that are not code: design,

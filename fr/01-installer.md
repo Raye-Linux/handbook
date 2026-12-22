@@ -13,7 +13,7 @@
 
 ## 1. Télécharger l'image
 
-Téléchargez l'image de Raye (le fichier `.iso`, environ 3,23 Go) sur
+Téléchargez l'image de Raye (le fichier `.iso`) sur
 rayelinux.com. Pour être sûr que le téléchargement est complet, sa taille
 doit correspondre à celle de la page de téléchargement, et son SHA-256 à
 celui qui y est indiqué.

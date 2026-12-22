@@ -27,9 +27,9 @@ the desktop fails to show twice in a row, Raye switches to a simpler display
 mode by itself, which helps some cards but not all. If it happens to you,
 say so in #bugs on Discord: the team is still working on it.
 
-**No Raye kernel with NVIDIA's driver.** NVIDIA's prebuilt modules only
-load on the standard kernel, so Settings does not offer the Raye kernel on
-a PC that uses them, and says why.
+**The Raye kernel does not support every NVIDIA driver.** It has modules for
+the current ones. When yours has none, Settings does not offer the Raye
+kernel and says why.
 
 **The Graphics Card panel is new.** Its fan curve and power limit have been
 checked on test data, not yet on every generation of AMD card. Restore
