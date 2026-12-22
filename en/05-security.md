@@ -66,7 +66,7 @@ keys were reset.
 
 From now on Raye keeps Ubuntu's signed kernel as a fallback until the key
 is really enrolled. The key (public part) is also at
-https://dl.rayelinux.com/keys/ ; the kernel and its modules are always
+https://dl.rayelinux.com/keys/raye-boot.der ; the kernel and its modules are always
 signed, so nothing needs to be left unsigned.
 
 ## Broadcom Wi-Fi cards

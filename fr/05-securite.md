@@ -73,7 +73,7 @@ réinitialisées.
 
 Désormais Raye garde le noyau signé d'Ubuntu en secours tant que la clé
 n'est pas réellement enrôlée. La clé (partie publique) est aussi sur
-https://dl.rayelinux.com/keys/ ; le noyau et ses modules sont toujours
+https://dl.rayelinux.com/keys/raye-boot.der ; le noyau et ses modules sont toujours
 signés, rien n'a besoin d'être laissé non signé.
 
 ## Les cartes Wi-Fi Broadcom
