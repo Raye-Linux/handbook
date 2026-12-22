@@ -27,3 +27,16 @@ Dans **Paramètres → Raye Update**, choisissez de **1 à 5 semaines**, puis
 **Suspendre**. Pendant la pause, rien n'est vérifié ni téléchargé, sauf les
 correctifs de sécurité, qui continuent de s'installer. **Reprendre les mises
 à jour** met fin à la pause quand vous voulez.
+
+## En option sur les processeurs x86-64-v3
+
+Les paquets amd64v3 sont désactivés par défaut. Sur un PC qui utilise le noyau
+Raye, cette option ajoute aussi le noyau Raye v3. Au redémarrage, il démarre
+en priorité. Le noyau générique reste dans le menu de démarrage.
+
+**Attention ! Après le changement, ce disque exige un processeur x86-64-v3. Il
+ne démarrera plus sur un PC ou une machine virtuelle incompatible. Désactiver
+l’option arrête les nouvelles installations amd64v3, mais laisse les paquets
+déjà installés en place. En cas de doute, laissez l’option désactivée.**
+
+La prochaine mise à jour téléchargera environ 750 Mo et réinstallera près de 1 500 paquets. Pour vérifier la compatibilité, lancez `/usr/libexec/raye-apt-v3 status`. Si votre processeur est compatible et que vous acceptez ces contraintes, lancez `sudo /usr/libexec/raye-apt-v3 enable --yes`.

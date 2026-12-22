@@ -21,7 +21,7 @@ Raye.
 
 ## Où chercher en premier
 
-- **Signaler un problème** et **Ce que cette bêta fait encore mal** : la réponse
+- **Signaler un problème** et **Problèmes connus** : la réponse
   est peut-être déjà écrite.
 - **Mises à jour**, **Installer**, **Programmes Windows** : les trois sujets sur
   lesquels les gens posent le plus de questions.

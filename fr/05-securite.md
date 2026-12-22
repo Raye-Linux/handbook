@@ -1,13 +1,27 @@
 # Sécurité : chiffrement, clé de récupération, démarrage
 
+## Connexion et récupération
+
+Dans l’installateur, choisissez la connexion par code PIN ou par mot de passe
+et configurez vos questions de sécurité. Vous pourrez modifier vos choix dans
+Paramètres → Comptes → Options de connexion.
+
+Votre code PIN ouvre la session et déverrouille l’écran. Votre mot de passe
+fonctionne toujours et reste nécessaire pour sudo. En cas d’oubli, utilisez le
+lien sous le champ de connexion ou de déverrouillage. Répondez aux questions
+que vous avez configurées pour choisir un nouveau code ou mot de passe.
+
+Le disque chiffré a son propre mot de passe. Gardez aussi sa clé de
+récupération en lieu sûr.
+
 ## Le disque chiffré
 
 Si vous avez coché **Chiffrer le système** à l'installation, tout le disque
 est chiffré : sans le mot de passe, un ordinateur volé ne livre rien.
 
 Sur la plupart des ordinateurs récents, la **puce de sécurité** (TPM) ouvre
-le disque toute seule au démarrage, et vous n'entrez que votre mot de passe
-de session. Si la puce ne répond pas (mise à jour du micrologiciel, disque
+le disque toute seule au démarrage, puis vous ouvrez votre session avec votre
+code PIN ou votre mot de passe. Si la puce ne répond pas (mise à jour du micrologiciel, disque
 déplacé dans un autre ordinateur), l'écran de démarrage demande le mot de
 passe du disque.
 

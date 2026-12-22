@@ -20,7 +20,7 @@ Windows. Rien à installer avant, aucune question.
 - Les polices et les bibliothèques Visual C++ de Microsoft sont
   téléchargées en arrière-plan dès que le PC est en ligne ; avant cela,
   certains textes s'affichent dans une autre police. Voir
-  [Ce que cette bêta fait encore mal](07-cette-beta.md).
+  [Problèmes connus](07-cette-beta.md).
 
 ## Ce qui a été essayé
 

@@ -4,10 +4,10 @@ How to install, use and fix Raye Linux, written for people coming from
 Windows. Short pages, plain words, no terminal unless there is really no
 other way.
 
-This handbook is the one for **Raye Linux 1.0** - the release in `VERSION`,
+This handbook is the one for **Raye Linux 3.0** - the release in `VERSION`,
 which mirrors `iso/VERSION`. Nothing else here repeats the number.
 
-Ce manuel est celui de **Raye Linux 1.0**.
+Ce manuel est celui de **Raye Linux 3.0**.
 
 | | Français | English |
 |---|---|---|
@@ -17,7 +17,7 @@ Ce manuel est celui de **Raye Linux 1.0**.
 | Windows programs | [Les programmes Windows](fr/04-programmes-windows.md) | [Windows programs](en/04-windows-programs.md) |
 | Security | [Sécurité](fr/05-securite.md) | [Security](en/05-security.md) |
 | Reporting a problem | [Signaler un problème](fr/06-signaler-un-probleme.md) | [Reporting a problem](en/06-report-a-bug.md) |
-| What this beta gets wrong | [Ce que cette bêta fait encore mal](fr/07-cette-beta.md) | [What this beta still gets wrong](en/07-this-beta.md) |
+| Known issues | [Problèmes connus](fr/07-cette-beta.md) | [Known issues](en/07-this-beta.md) |
 | What Raye does not do yet | [Ce que Raye ne fait pas (encore)](fr/08-not-in-raye.md) | [What Raye does not do (yet)](en/08-not-in-raye.md) |
 | Installing next to Windows | [Installer à côté de Windows](fr/09-windows-a-cote.md) | [Installing next to Windows](en/09-windows-alongside.md) |
 | For developers | [Pour les développeurs](fr/10-pour-les-developpeurs.md) | [For developers](en/10-for-developers.md) |
@@ -35,7 +35,7 @@ Ce manuel est celui de **Raye Linux 1.0**.
 | Roles and levels | [Rôles et niveaux](fr/28-roles-equipe.md) | [Roles and levels](en/28-team-roles.md) |
 
 Testing the beta: read **Reporting a problem** before you need it, and
-**What this beta still gets wrong** when something breaks - your problem
+**Known issues** when something breaks - your problem
 may already be written down there.
 
 ## Test

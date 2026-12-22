@@ -17,7 +17,7 @@ Nothing to install first, no questions.
   Raye offers that version first: it fits in better.
 - Microsoft's fonts and Visual C++ runtimes are fetched in the background
   once the PC is online; until then some text comes out in another
-  typeface. See [What this beta still gets wrong](07-this-beta.md).
+  typeface. See [Known issues](07-this-beta.md).
 
 ## What has been tried
 

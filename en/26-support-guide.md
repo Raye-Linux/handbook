@@ -20,7 +20,7 @@ Discord. You are the first face of Raye for many people.
 
 ## Where to look first
 
-- **Reporting a problem** and **What this beta still gets wrong**: the answer
+- **Reporting a problem** and **Known issues**: the answer
   may be written down already.
 - **Updates**, **Installing**, **Windows programs**: the three subjects most
   people ask about.

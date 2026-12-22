@@ -18,7 +18,7 @@ All the repositories are in the Raye-Linux organisation on GitHub
 (https://github.com/Raye-Linux): iso, kernel, settings, theme, store, files,
 update, website, handbook and the others. The same repositories are mirrored
 on Codeberg, GitLab and the Raye Forgejo.
-The `security` repository contains the packages, configuration and documentation for Raye Linux Security.
+The `raye-shade` repository contains the packages, configuration and documentation for Raye Shade (the security edition of Raye Linux).
 
 ## How you work
 

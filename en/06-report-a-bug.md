@@ -1,9 +1,8 @@
 # Reporting a problem
 
-This is a beta, so the most useful thing you can do with it is say what
-went wrong. Two doors, both read:
+Tell us what happened and how to reproduce it. You can use either channel.
 
-- an issue at **https://github.com/Raye-Linux/releases/issues**
+- an issue at **https://github.com/Raye-Linux/iso/issues**
 - an e-mail to **bonjour@rayelinux.com**
 
 ## What to write

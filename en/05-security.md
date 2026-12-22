@@ -1,12 +1,26 @@
 # Security: encryption, recovery key, startup
 
+## Sign-in and recovery
+
+In Raye Setup, choose a PIN or a password for sign-in and set up your security
+questions. To change your choices later, open Settings → Accounts → Sign-in
+options.
+
+Use your PIN to sign in or unlock the screen. Your password still works, and
+sudo still requires it. If you forget your PIN or password, follow the link on
+the sign-in or lock screen. Answer the questions you set up to choose a new
+PIN or password.
+
+An encrypted disk has its own password. Keep its recovery key in a safe place
+too.
+
 ## The encrypted disk
 
 If you ticked **Encrypt the system** when installing, the whole disk is
 encrypted: a stolen computer gives nothing away without the password.
 
 On most recent computers the **security chip** (TPM) opens the disk by
-itself at startup, and you only type your account password. If the chip
+itself at startup, and you sign in with your PIN or password. If the chip
 does not answer (firmware update, disk moved to another computer), the
 startup screen asks for the disk password.
 

@@ -24,3 +24,16 @@ have to wait for the next good moment.
 In **Settings → Raye Update**, pick **1 to 5 weeks**, then **Pause**. While
 paused nothing is checked or downloaded, except security fixes, which
 keep coming. **Resume updates** ends the pause whenever you like.
+
+## Optional packages for x86-64-v3 processors
+
+The amd64v3 packages are off by default. On a PC running the Raye kernel,
+enabling them also installs the Raye v3 kernel. It starts first on the next
+boot. The generic kernel stays in the boot menu.
+
+**Warning! After the switch, this disk requires an x86-64-v3 processor. It will
+no longer boot on a PC or virtual machine without that support. Disabling the
+option stops new amd64v3 installations and leaves existing packages in place.
+If in doubt, leave it off.**
+
+The next update downloads about 750 MB and reinstalls around 1,500 packages. Check compatibility with `/usr/libexec/raye-apt-v3 status`. If your processor supports it and you accept these limits, run `sudo /usr/libexec/raye-apt-v3 enable --yes`.
