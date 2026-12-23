@@ -10,6 +10,7 @@ Use your PIN to sign in or unlock the screen. Your password still works, and
 sudo still requires it. If you forget your PIN or password, follow the link on
 the sign-in or lock screen. Answer the questions you set up to choose a new
 PIN or password.
+Step by step: [Forgot your password or PIN?](14-forgot-password.md)
 
 An encrypted disk has its own password. Keep its recovery key in a safe place
 too.

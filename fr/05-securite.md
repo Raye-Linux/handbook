@@ -10,6 +10,7 @@ Votre code PIN ouvre la session et déverrouille l’écran. Votre mot de passe
 fonctionne toujours et reste nécessaire pour sudo. En cas d’oubli, utilisez le
 lien sous le champ de connexion ou de déverrouillage. Répondez aux questions
 que vous avez configurées pour choisir un nouveau code ou mot de passe.
+Pas à pas : [Mot de passe ou NIP oublié ?](14-mot-de-passe-oublie.md)
 
 Le disque chiffré a son propre mot de passe. Gardez aussi sa clé de
 récupération en lieu sûr.

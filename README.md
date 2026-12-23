@@ -24,6 +24,7 @@ Ce manuel est celui de **Raye Linux 3.0**.
 | Chromebooks | [Installer sur un Chromebook](fr/11-chromebooks.md) | [Installing on a Chromebook](en/11-chromebooks.md) |
 | Hyprland | [Hyprland sur Raye : tout changer](fr/12-hyprland.md) | [Hyprland on Raye: change everything](en/12-hyprland.md) |
 | Going live on TikTok | [Passer en direct sur TikTok](fr/13-direct-tiktok.md) | [Go live on TikTok from Raye](en/13-go-live-on-tiktok.md) |
+| Forgot your password or PIN | [Mot de passe ou NIP oublié](fr/14-mot-de-passe-oublie.md) | [Forgot your password or PIN](en/14-forgot-password.md) |
 | Community rules | [Règles de la communauté](fr/20-regles-equipe.md) | [Community rules](en/20-team-rules.md) |
 | Moderator guide | [Guide du modérateur](fr/21-guide-moderateur.md) | [Moderator guide](en/21-moderator-guide.md) |
 | Developer guide | [Guide du développeur](fr/22-guide-developpeur.md) | [Developer guide](en/22-developer-guide.md) |

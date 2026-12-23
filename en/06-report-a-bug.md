@@ -5,6 +5,8 @@ Tell us what happened and how to reproduce it. You can use either channel.
 - an issue at **https://github.com/Raye-Linux/iso/issues**
 - an e-mail to **bonjour@rayelinux.com**
 
+Locked out? Read [Forgot your password or PIN?](14-forgot-password.md) first.
+
 ## What to write
 
 Four lines are enough, and they are the four that save a round trip:

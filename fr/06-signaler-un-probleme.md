@@ -5,6 +5,8 @@ Décrivez le problème et indiquez comment le reproduire. Choisissez le moyen qu
 - un ticket sur **https://github.com/Raye-Linux/iso/issues**
 - un courriel à **bonjour@rayelinux.com**
 
+Vous ne pouvez plus vous connecter ? Lisez d'abord [Mot de passe ou NIP oublié ?](14-mot-de-passe-oublie.md).
+
 ## Quoi écrire
 
 Quatre lignes suffisent, et ce sont les quatre qui évitent un
