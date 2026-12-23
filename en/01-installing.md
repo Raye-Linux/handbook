@@ -2,10 +2,11 @@
 
 ## What you need
 
-- A 64-bit PC (Intel or AMD, dual-core from 2008 or newer, such as a Core 2
-  Duo) that starts in UEFI mode or the older BIOS mode, 3 GB of memory (8 GB
-  recommended) and 25 GB of free disk space (a hard disk works, an SSD is
-  recommended). Tested by our community on a 2009 laptop (Core 2 Duo, 3 GB of
+- A 64-bit PC (Intel or AMD, 2 processor cores, from 2008 or newer, such as a
+  Core 2 Duo) that starts in UEFI mode or the older BIOS mode, 2 GB of memory
+  (8 GB recommended) and 25 GB of free disk space (a hard disk works, an SSD is
+  recommended). 2 GB is enough for the web and office work with few tabs, not
+  for games. Tested by our community on a 2009 laptop (Core 2 Duo, 3 GB of
   memory, hard disk).
 - A USB stick of 8 GB or more. Everything on it will be erased.
 - About 20 minutes, and a backup of your important files: installing can
