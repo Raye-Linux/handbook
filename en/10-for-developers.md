@@ -6,7 +6,7 @@ Nothing in it is on until you turn it on.
 - **Developer Mode** unlocks the rest. From your next sign-in, Raye's own
   apps also write detailed logs. Turning it off turns Device Portal off.
 - **Device Portal** lets you manage this PC from a browser on the same
-  network. See below.
+  network, as explained below.
 - **Device discovery** lets devices on the network find Device Portal by
   this PC's name.
 - **OpenSSH server** lets you sign in to this PC from another computer

@@ -90,5 +90,5 @@ computer then starts on Raye.
   fixed one is dated November 15) and rewrite the stick.
 - **The stick does not show in the boot menu**: rewrite it in DD mode, try
   another USB port, and check that the computer starts in UEFI mode.
-- Still stuck? Ask on the Raye Linux Discord, in #help, with your computer's
+- If you are still stuck, ask on the Raye Linux Discord, in #help, with your computer's
   model and a photo of the screen.

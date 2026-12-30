@@ -244,7 +244,7 @@ après l'autre :
     cd chromebook-linux-audio
     ./setup-audio
 
-Puis redémarrez. Les mises à jour du paquet son du système peuvent défaire
+Puis redémarrez l'ordinateur. Les mises à jour du paquet son du système peuvent défaire
 la réparation ; si le son disparaît après une mise à jour, relancez
 `./setup-audio`.
 

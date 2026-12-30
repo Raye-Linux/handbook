@@ -97,5 +97,5 @@ L'ordinateur démarre alors sur Raye.
 - **La clé n'apparaît pas dans le menu de démarrage** : réécrivez-la en mode
   DD, essayez un autre port USB, et vérifiez que l'ordinateur démarre en
   mode UEFI.
-- Toujours bloqué ? Demandez sur le Discord de Raye Linux, dans #help, avec
+- Si vous êtes encore bloqué, demandez sur le Discord de Raye Linux, dans #help, avec
   le modèle de votre ordinateur et une photo de l'écran.

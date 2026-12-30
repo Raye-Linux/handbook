@@ -220,7 +220,7 @@ Raye. Open a terminal (Konsole) and type, one line at a time:
     cd chromebook-linux-audio
     ./setup-audio
 
-Then restart. Updates of the system's sound package can undo the fix; if
+Then restart the computer. Updates of the system's sound package can undo the fix; if
 the sound goes away after an update, run `./setup-audio` again.
 
 **Protect your speakers.** On some **Skylake**, **Kaby Lake** and **Apollo
